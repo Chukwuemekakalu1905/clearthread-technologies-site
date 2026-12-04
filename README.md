@@ -20,9 +20,9 @@ Prices match the internal pricing guide:
 - DIY Self-Edit — $79 setup, $19/month, or $190 a year. Self-editing is marked Coming soon.
 - Starter — $99 setup, $39/month, or $390 a year. Up to 3 pages, 2 included edits a month.
 - Standard (Most popular) — $249 setup, $49/month, or $490 a year. Up to 5 pages, 4 included edits a month.
-- Plus — $399 setup, $69/month, or $690 a year. Up to 8 pages, 6 included edits a month, bilingual site and a custom domain included.
+- Plus — $399 setup, $69/month, or $690 a year. Up to 8 pages, 6 included edits a month, bilingual site; domain registration included in setup.
 
-Extra edits are $40 each on every plan, or a 3-pack for $99. DIY, Starter, and Standard use a custom domain at $5 a month for a public web address. Plus includes a custom domain.
+Extra edits are $40 each on every plan, or a 3-pack for $99. Every plan's setup fee includes domain registration.
 
 To get started, call or text (346) 977-1698, or email clearthreadtechnologies@gmail.com.
 
