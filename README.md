@@ -1,6 +1,6 @@
 # ClearThread Technologies marketing site
 
-Pre-launch marketing site for ClearThread Technologies LLC, a Phoenix-area website service.
+Pre-launch marketing site for ClearThread, a Phoenix-area website service and a product of CareTrace Technologies LLC.
 
 Live preview: https://chukwuemekakalu1905.github.io/clearthread-technologies-site/
 
