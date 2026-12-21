@@ -44,8 +44,7 @@ export async function onRequestPost(context) {
     return redirect(ERROR_URL);
   }
 
-  const apiKey = context.env.BREVO_API_KEY;
-  if (!apiKey) {
+  if (!context.env.EMAIL) {
     return redirect(ERROR_URL);
   }
 
@@ -60,28 +59,15 @@ export async function onRequestPost(context) {
     `Request: ${message}`,
   ].join("\n");
 
-  let brevoResponse;
   try {
-    brevoResponse = await fetch("https://api.brevo.com/v3/smtp/email", {
-      method: "POST",
-      headers: {
-        "api-key": apiKey,
-        "content-type": "application/json",
-        accept: "application/json",
-      },
-      body: JSON.stringify({
-        sender: { email: "noreply@caretrace-health.com", name: "ClearThread Website" },
-        to: [{ email: "vkalubenja@caretrace-health.com" }],
-        replyTo: { email: email },
-        subject: "New client update request from the ClearThread website",
-        textContent: textContent,
-      }),
+    await context.env.EMAIL.send({
+      from: { email: "noreply@getclearthread.com", name: "ClearThread Website" },
+      to: "vkalubenja@caretrace-health.com",
+      replyTo: email,
+      subject: "New client update request from the ClearThread website",
+      text: textContent,
     });
   } catch {
-    return redirect(ERROR_URL);
-  }
-
-  if (!brevoResponse.ok) {
     return redirect(ERROR_URL);
   }
 
