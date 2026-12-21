@@ -44,14 +44,9 @@ export async function onRequestPost(context) {
     return redirect(ERROR_URL);
   }
 
-  const apiKey = context.env.BREVO_API_KEY;
-  if (!apiKey) {
-    return redirect(ERROR_URL);
-  }
-
   const topicLabel = TOPIC_LABELS[topic] || topic;
 
-  const textContent = [
+  const text = [
     `Name: ${name}`,
     `Business: ${business}`,
     `Email: ${email}`,
@@ -60,28 +55,39 @@ export async function onRequestPost(context) {
     `Request: ${message}`,
   ].join("\n");
 
-  let brevoResponse;
+  // The mailer Worker (service binding MAILER) sends through Cloudflare
+  // Email Sending. The destination and sender are pinned in the Worker;
+  // no credentials are involved in this path.
+  let mailerResponse;
   try {
-    brevoResponse = await fetch("https://api.brevo.com/v3/smtp/email", {
+    mailerResponse = await context.env.MAILER.fetch("https://mailer/send", {
       method: "POST",
-      headers: {
-        "api-key": apiKey,
-        "content-type": "application/json",
-        accept: "application/json",
-      },
+      headers: { "content-type": "application/json" },
       body: JSON.stringify({
-        sender: { email: "noreply@caretrace-health.com", name: "ClearThread Website" },
-        to: [{ email: "vkalubenja@caretrace-health.com" }],
-        replyTo: { email: email },
+        to: "vkalubenja@caretrace-health.com",
+        from: "noreply@getclearthread.com",
+        fromName: "ClearThread Website",
+        replyTo: email,
         subject: "New client update request from the ClearThread website",
-        textContent: textContent,
+        text: text,
       }),
     });
   } catch {
     return redirect(ERROR_URL);
   }
 
-  if (!brevoResponse.ok) {
+  if (!mailerResponse.ok) {
+    return redirect(ERROR_URL);
+  }
+
+  let mailerResult;
+  try {
+    mailerResult = await mailerResponse.json();
+  } catch {
+    return redirect(ERROR_URL);
+  }
+
+  if (!mailerResult || mailerResult.ok !== true) {
     return redirect(ERROR_URL);
   }
 
