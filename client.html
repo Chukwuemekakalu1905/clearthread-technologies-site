@@ -9,9 +9,14 @@
   When this site moves to a custom domain, send Content-Security-Policy as an HTTP
   header and include frame-ancestors 'none'.
 -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'self' mailto:; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
-<meta name="description" content="The ClearThread Technologies client portal is coming soon. This page does not collect account details or passwords.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'self'; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<meta name="description" content="The ClearThread Technologies client portal: request a site update, manage billing and invoices, ask for another copy of your monthly report, or get self-editor access on the DIY Self-Edit plan.">
 <title>Client portal — ClearThread Technologies</title>
+<link rel="canonical" href="https://chukwuemekakalu1905.github.io/clearthread-technologies-site/client.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Client portal — ClearThread Technologies">
+<meta property="og:description" content="Request a site update, manage billing, get another copy of your monthly report, or reach the self-edit tool.">
+<meta property="og:url" content="https://chukwuemekakalu1905.github.io/clearthread-technologies-site/client.html">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/styles.css" integrity="sha384-HgNHmehh7Kn3dHtT71NWEiT5hJgRvLLc+GMz8FNLKTPAbg0OEgYb0PmsHzw9TLdK" crossorigin="anonymous">
 </head>
@@ -48,19 +53,139 @@
     <div class="wrap">
       <p class="eyebrow">Clients</p>
       <h1>Client portal</h1>
+      <p>Already a ClearThread client? This is your home base: request a site update, sort out billing and invoices, ask for another copy of your monthly report, or get set up with the self-edit tool.</p>
     </div>
   </section>
+
   <section class="section">
     <div class="wrap">
-      <div class="portal">
-        <img src="assets/logo.svg" width="56" height="56" alt="">
-        <h2>Coming soon</h2>
-        <p>After you are a client, this is where you will sign in to see invoices, request updates, and view reports.</p>
-        <p class="muted">The portal is not available yet. This page does not collect a password, username, or any other account details.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="contact.html">Contact us</a>
-          <a class="btn btn-outline" href="subscribe.html">View plans</a>
+      <div class="section-head">
+        <h2>What you can do here</h2>
+        <p>Everything a client needs day to day, in one place.</p>
+      </div>
+      <div class="cards-2">
+        <article class="card">
+          <h3>Edit your site</h3>
+          <p>The self-edit tool comes with the DIY Self-Edit plan: change your hours, prices, text, and photos yourself, whenever you like. Editor access is switched on for each client individually, so there is no public sign-in page for it.</p>
+          <p>On the DIY Self-Edit plan and ready for your editor access? Contact us and it will be set up for your site.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="contact.html">Contact us for access</a>
+            <a class="btn btn-outline" href="subscribe.html">See the DIY plan</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Billing &amp; invoices</h3>
+          <p>Payments run through Stripe. In the secure Stripe billing portal you can view past invoices, update the card on file, and check your plan details — sign-in there uses the email on your account, and your card number never passes through this site.</p>
+          <p>The portal link is being switched on. Until it is live here, contact us for anything billing-related — an invoice copy, a card update, or a plan change — and it will be handled within your plan&rsquo;s response time.</p>
+          <p>To cancel a monthly plan, email <a href="mailto:clearthreadtechnologies@gmail.com">clearthreadtechnologies@gmail.com</a> — cancellation takes effect at the end of the current period, per the <a href="terms.html">terms</a>.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="contact.html">Contact us about billing</a>
+            <a class="btn btn-outline" href="subscribe.html">View plans</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Request an update</h3>
+          <p>On a managed plan — Starter, Standard, or Plus — this is how you ask for edits: new hours, a price change, fresh photos, a new page. Use the form below and the request lands straight in the ClearThread inbox.</p>
+          <p>Each plan includes a set number of content edits a month. Extra edits are $40 each, or a 3-pack for $99.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#request">Go to the form</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Your reports</h3>
+          <p>Every managed plan — Starter, Standard, and Plus — includes visitor stats and a short monthly report, delivered by email. There is no report login to keep track of; the report comes to you.</p>
+          <p>Missed one, or want another copy sent again? Ask on the form below with the report option already picked for you.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="client.html?topic=report#request">Request a copy</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-muted" id="request">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Request an update</p>
+        <h2>Send a request</h2>
+        <p>Tell us what you need and the request goes straight to the ClearThread inbox. You will hear back within the response time on your plan.</p>
+      </div>
+      <div class="notice" id="request-sent" hidden tabindex="-1">Thank you — your request has been sent. If you need us sooner, call or text (346) 977-1698.</div>
+      <div class="notice" id="request-error" hidden tabindex="-1">That did not go through — please check the required fields and try again, or email <a href="mailto:clearthreadtechnologies@gmail.com">clearthreadtechnologies@gmail.com</a> instead.</div>
+      <div class="contact-grid">
+        <div>
+          <h3>How requests work</h3>
+          <ul class="contact-meta">
+            <li><span>Starter</span> 2 included content edits a month · 3-business-day response</li>
+            <li><span>Standard</span> 4 included content edits a month · 2-business-day response</li>
+            <li><span>Plus</span> 6 included content edits a month · next-business-day response</li>
+            <li><span>DIY Self-Edit</span> 1 help request a month · 3-business-day response</li>
+          </ul>
+          <p>Extra edits are $40 each, or a 3-pack for $99. The more specific the request — the page, the exact new hours or prices, the photos to use — the faster it gets done.</p>
         </div>
+        <form action="/api/client-request" method="POST">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="business">Business name</label>
+            <input id="business" name="business" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="plan">Your plan</label>
+            <select id="plan" name="plan">
+              <option value="DIY Self-Edit">DIY Self-Edit</option>
+              <option value="Starter">Starter</option>
+              <option value="Standard" selected>Standard</option>
+              <option value="Plus">Plus</option>
+              <option value="Not sure">Not sure</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="topic">What is this about?</label>
+            <select id="topic" name="topic">
+              <option value="update">A site update</option>
+              <option value="report">A copy of my monthly report</option>
+              <option value="billing">A billing question</option>
+              <option value="editor">Self-editor access</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Your request</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <div class="field" hidden aria-hidden="true">
+            <label for="_honey">Leave this field empty</label>
+            <input id="_honey" name="_honey" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="btn btn-primary" type="submit">Send request</button>
+          <p class="form-status" role="status">Rather talk it through? Call or text <a href="tel:+13469771698">(346) 977-1698</a>, or also text or call <a href="tel:+14805732943">(480) 573-2943</a>.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Help</p>
+        <h2>Talk to a person</h2>
+        <p>Anything that does not fit the form — a question about your site, your plan, or your account — reach out the regular way.</p>
+      </div>
+      <ul class="contact-meta">
+        <li><span>Email</span> <a href="mailto:clearthreadtechnologies@gmail.com">clearthreadtechnologies@gmail.com</a></li>
+        <li><span>Phone</span> <a href="tel:+13469771698">(346) 977-1698</a> · <a href="sms:+13469771698">Text this number</a></li>
+        <li><span>Also text or call</span> <a href="tel:+14805732943">(480) 573-2943</a> · <a href="sms:+14805732943">Text this number</a></li>
+        <li><span>Area</span> Phoenix metro, Arizona</li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn-primary" href="contact.html">Contact page</a>
       </div>
     </div>
   </section>
@@ -113,5 +238,6 @@
   </div>
 </footer>
 <script src="js/main.js" integrity="sha384-YbtDyDm2L39sZ0KrC+PEB/Qw1IMBSGCDG+PkDgKf7nJ9GGmHDC/ZnPII2zpDSSsY" crossorigin="anonymous"></script>
+<script src="js/client.js" integrity="sha384-Grxzae4vq9btERcwECSTIUxcSWh08iBPY6dVYpn74Ndh8R+hQREG/fP+cZbj8ZCa" crossorigin="anonymous"></script>
 </body>
 </html>
