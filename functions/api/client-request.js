@@ -64,7 +64,7 @@ export async function onRequestPost(context) {
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({
-        to: "vkalubenja@caretrace-health.com",
+        to: "clearthreadtechnologies@gmail.com",
         from: "noreply@getclearthread.com",
         fromName: "ClearThread Website",
         replyTo: email,
