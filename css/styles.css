@@ -745,6 +745,10 @@ section[id] {
   color: var(--text);
 }
 
+.plan li a {
+  color: inherit;
+}
+
 .plan-featured .muted,
 .plan-featured li {
   color: #efe8db;
@@ -1022,6 +1026,14 @@ form {
   color: #d0c9bc;
   max-width: 36rem;
   font-size: 1.1rem;
+}
+
+.page-hero .actions {
+  margin-top: 1.5rem;
+}
+
+.card .actions {
+  margin-top: 1.15rem;
 }
 
 .prose {

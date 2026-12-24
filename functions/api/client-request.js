@@ -5,7 +5,7 @@ const TOPIC_LABELS = {
   update: "A site update",
   report: "A copy of my monthly report",
   billing: "A billing question",
-  editor: "Self-editor access",
+  editor: "Client Portal or Site Editor help",
   other: "Something else",
 };
 

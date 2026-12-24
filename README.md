@@ -10,14 +10,14 @@ Live preview: https://chukwuemekakalu1905.github.io/clearthread-technologies-sit
 - `subscribe.html` — the same plans, with call and text buttons to get started
 - `portfolio.html` — concept redesigns, clearly labeled as concepts
 - `contact.html` — contact details and a form that does not send messages
-- `client.html` — client portal notice (no login form)
+- `client.html` — client portal sign-in, linking to https://editor.getclearthread.com
 - `terms.html` / `privacy.html` — current public notes; a complete agreement and privacy policy will be provided before work starts
 
 ## Public plans
 
 Prices match the internal pricing guide:
 
-- DIY Self-Edit — $79 setup, $19/month, or $190 a year. Self-editing is marked Coming soon.
+- DIY Self-Edit — $79 setup, $19/month, or $190 a year. Self-editing is available in the Client Portal.
 - Starter — $99 setup, $39/month, or $390 a year. Up to 3 pages, 2 included edits a month.
 - Standard (Most popular) — $249 setup, $49/month, or $490 a year. Up to 5 pages, 4 included edits a month.
 - Plus — $399 setup, $69/month, or $690 a year. Up to 8 pages, 6 included edits a month, bilingual site; domain registration included in setup.
