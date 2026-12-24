@@ -7,7 +7,7 @@ Live preview: https://chukwuemekakalu1905.github.io/clearthread-technologies-sit
 ## Pages
 
 - `index.html` — home, including the current plan cards
-- `subscribe.html` — the same plans, with call and text buttons to get started
+- `subscribe.html` — the same plans, with monthly and annual Stripe checkout buttons
 - `portfolio.html` — concept redesigns, clearly labeled as concepts
 - `contact.html` — contact details and a form that does not send messages
 - `client.html` — client portal sign-in, linking to https://editor.getclearthread.com
@@ -24,7 +24,7 @@ Prices match the internal pricing guide:
 
 Extra edits are $40 each on every plan, or a 3-pack for $99. Every plan's setup fee includes domain registration.
 
-To get started, call or text (346) 977-1698, or email clearthreadtechnologies@gmail.com.
+To get started, choose monthly or annual checkout on `subscribe.html`. Questions or custom requests: call or text (346) 977-1698, or email clearthreadtechnologies@gmail.com.
 
 ## Local preview
 
